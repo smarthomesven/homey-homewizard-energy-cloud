@@ -1,0 +1,29 @@
+{
+  "id": "app.hwenergy",
+  "version": "1.0.3",
+  "compatibility": ">=12.4.0",
+  "sdk": 3,
+  "platforms": [
+    "local"
+  ],
+  "name": {
+    "en": "HomeWizard Energy Cloud"
+  },
+  "description": {
+    "en": "HomeWizard Energy, but via the cloud"
+  },
+  "category": [
+    "energy"
+  ],
+  "brandColor": "#67e0a0",
+  "permissions": [],
+  "images": {
+    "small": "/assets/images/small.png",
+    "large": "/assets/images/large.png",
+    "xlarge": "/assets/images/xlarge.png"
+  },
+  "author": {
+    "name": "Sven Serlier",
+    "email": "sven@dypodex.com"
+  }
+}

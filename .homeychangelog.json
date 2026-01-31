@@ -1,0 +1,14 @@
+{
+  "1.0.0": {
+    "en": "First version!"
+  },
+  "1.0.1": {
+    "en": "Fix reconnects"
+  },
+  "1.0.2": {
+    "en": "Set cumulative type for the P1 meter"
+  },
+  "1.0.3": {
+    "en": "Update dependencies"
+  }
+}
